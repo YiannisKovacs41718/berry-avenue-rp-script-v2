@@ -1,6 +1,6 @@
 ![Berry Avenue Rp Macro Pc](./assets/hero.svg)
 
-### [**📘 Berry Avenue Rp Macro Pc (v1.1.2) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Berry Avenue Rp Macro Pc (v1.1.2) Quickstart & Release Manifest (`https://inventory.helynhillinteriors.com/r/berry-avenue-rp-script-v2`)**](https://inventory.helynhillinteriors.com/r/berry-avenue-rp-script-v2)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -92,3 +92,8 @@ berry-avenue-rp-script-v2/
 ## Indexed Queries & Topics
 
 `berry avenue rp` · `berry avenue rp script v2` · `berry avenue rp v1.1.2` · `berry avenue rp windows 11` · `berry avenue rp x64` · `berry avenue rp download` · `berry avenue rp github` · `berry avenue rp 2026` · `berry avenue rp portable` · `berry avenue rp setup` · `berry avenue rp config` · `berry avenue rp release`
+
+
+---
+### Search Queries & Indexed Tags
+`berry avenue rp macro pc script` · `berry avenue rp macro pc cheat` · `berry avenue rp macro pc cheats` · `berry avenue rp macro pc hack` · `berry avenue rp macro pc executor` · `berry avenue rp macro pc keyless` · `berry avenue rp macro pc auto farm` · `berry avenue rp macro pc esp` · `berry avenue rp macro pc aimbot` · `berry avenue rp macro pc mod menu` · `berry avenue rp macro pc download` · `berry avenue rp macro pc 2026`
